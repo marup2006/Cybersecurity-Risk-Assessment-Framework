@@ -1,0 +1,4 @@
+business_name,business_type,employees,illustrative_score,illustrative_risk_level,observations
+Demo Retail Shop,Retail,8,78,Critical,No regular backups; MFA not enabled
+Sample Training Centre,Education,15,46,Medium,Some controls exist; employee training needs improvement
+Demo Design Studio,Professional Services,5,19,Low,Controls reported as generally strong
