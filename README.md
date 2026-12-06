@@ -1,5 +1,5 @@
 # Cybersecurity Risk Assessment Framework for Small Businesses
-**Minor Project 1 - Shaikh Md Marup Yunush Ali
+Minor Project 1 - Shaikh Md Marup Yunush Ali
 
 ## Overview
 Educational Python/Streamlit prototype to assess common SME cybersecurity practices, calculate an indicative score, show risk areas, recommend safeguards, save local assessment history and export CSV.
